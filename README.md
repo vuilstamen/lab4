@@ -62,19 +62,19 @@
   <td width="50%" align="center" valign="top" style="padding: 10px; vertical-align: top;">
    <b>Рисунок 1. Эксперимент 1: поле 50 × 50</b><br>
    <sub>Дома: 150, пятиэтажки: 20, ТЦ: 5 | BFS: 98 шагов (вес 99), DFS: 1050 (вес 1051), Дейкстра: 98 (вес 99)</sub><br>
-   <img src="simulation_results/1.png" style="width: 100%; max-width: 450px; display: block; margin: 5px auto;">
+   <img src="couriers_output/1.png" style="width: 100%; max-width: 450px; display: block; margin: 5px auto;">
   </td>
   <td width="50%" align="center" valign="top" style="padding: 10px; vertical-align: top;">
    <b>Рисунок 2. Эксперимент 2: поле 100 × 100</b><br>
    <sub>Дома: 300, пятиэтажки: 40, ТЦ: 10 | BFS: 198 шагов (вес 199), DFS: 4196 (вес 4197), Дейкстра: 198 (вес 199)</sub><br>
-   <img src="simulation_results/2.png" style="width: 100%; max-width: 450px; display: block; margin: 5px auto;">
+   <img src="couriers_output/2.png" style="width: 100%; max-width: 450px; display: block; margin: 5px auto;">
   </td>
  </tr>
  <tr>
   <td width="50%" align="center" valign="top" style="padding: 10px; vertical-align: top;">
    <b>Рисунок 3. Эксперимент 3: поле 100 × 50</b><br>
    <sub>Дома: 225, пятиэтажки: 30, ТЦ: 8 | BFS: 148 шагов (вес 149), DFS: 2096 (вес 2097), Дейкстра: 148 (вес 149)</sub><br>
-   <img src="simulation_results/3.png" style="width: 100%; max-width: 450px; display: block; margin: 5px auto;">
+   <img src="couriers_output/3.png" style="width: 100%; max-width: 450px; display: block; margin: 5px auto;">
   </td>
   <td width="50%" align="center" valign="top" style="padding: 10px; vertical-align: top;">
   </td>
@@ -93,19 +93,19 @@
   <td width="50%" align="center" valign="top" style="padding: 10px; vertical-align: top;">
    <b>Рисунок 4. Эксперимент 4: разреженная застройка (100 × 100)</b><br>
    <sub>Дома: 450, пятиэтажки: 60, ТЦ: 15 | BFS: 198 шагов (вес 199), DFS: 3710 (вес 3711), Дейкстра: 198 (вес 199)</sub><br>
-   <img src="simulation_results/4.png" style="width: 100%; max-width: 450px; display: block; margin: 5px auto;">
+   <img src="couriers_output/4.png" style="width: 100%; max-width: 450px; display: block; margin: 5px auto;">
   </td>
   <td width="50%" align="center" valign="top" style="padding: 10px; vertical-align: top;">
    <b>Рисунок 5. Эксперимент 5: средняя плотность (100 × 100)</b><br>
    <sub>Дома: 600, пятиэтажки: 80, ТЦ: 20 | BFS: 198 шагов (вес 199), DFS: 3930 (вес 3931), Дейкстра: 198 (вес 199)</sub><br>
-   <img src="simulation_results/5.png" style="width: 100%; max-width: 450px; display: block; margin: 5px auto;">
+   <img src="couriers_output/5.png" style="width: 100%; max-width: 450px; display: block; margin: 5px auto;">
   </td>
  </tr>
  <tr>
   <td width="50%" align="center" valign="top" style="padding: 10px; vertical-align: top;">
    <b>Рисунок 6. Эксперимент 6: высокая плотность (100 × 50)</b><br>
    <sub>Дома: 750, пятиэтажки: 100, ТЦ: 25 | BFS: 198 шагов (вес 199), DFS: 3900 (вес 4181), Дейкстра: 198 (вес 199)</sub><br>
-   <img src="simulation_results/6.png" style="width: 100%; max-width: 450px; display: block; margin: 5px auto;">
+   <img src="couriers_output/6.png" style="width: 100%; max-width: 450px; display: block; margin: 5px auto;">
   </td>
   <td width="50%" align="center" valign="top" style="padding: 10px; vertical-align: top;">
   </td>
@@ -125,20 +125,20 @@
    <b>Рисунок 7. Эксперимент 7: поле 100 × 100 с весовыми зонами</b><br>
    <sub>Дома: 600, пятиэтажки: 80, ТЦ: 20; зоны: жёлтые (20), красные (40), оранжевые (30)<br>
    BFS: 198 шагов (вес 213), DFS: 3900 (вес 4181), Дейкстра: 198 (вес 199)</sub><br>
-   <img src="simulation_results/7.png" style="width: 100%; max-width: 450px; display: block; margin: 5px auto;">
+   <img src="couriers_output/7.png" style="width: 100%; max-width: 450px; display: block; margin: 5px auto;">
   </td>
   <td width="50%" align="center" valign="top" style="padding: 10px; vertical-align: top;">
    <b>Рисунок 8. Эксперимент 8: равновесное поле 100 × 100</b><br>
    <sub>Дома: 600, пятиэтажки: 80, ТЦ: 20, равновесные ячейки (вес = 1)<br>
    BFS: 198 шагов (вес 199), DFS: 3930 (вес 4391), Дейкстра: 198 (вес 199)</sub><br>
-   <img src="simulation_results/8.png" style="width: 100%; max-width: 450px; display: block; margin: 5px auto;">
+   <img src="couriers_output/8.png" style="width: 100%; max-width: 450px; display: block; margin: 5px auto;">
   </td>
  </tr>
 </table>
 
 <hr>
 
-### Блок 4. Влияние нарастания количества весовых зон (изображения 9–11)
+###Блок 4. Влияние нарастания количества весовых зон (изображения 9–11)</h3>
 <div align="justify">
 При высокой насыщенности карты дорогими зонами наблюдается максимальное расхождение стратегий: BFS продолжает идти по кратчайшему геометрическому пути прямо через завалы оранжевых и красных клеток (вес до 315), а DFS вообще не реагирует на веса, формируя астрономическую стоимость маршрута (до 6319). Алгоритм Дейкстры гибко перестраивает траекторию через центр карты, лавируя между жёлтыми и редкими белыми клетками и удерживая оптимальный вес 199.
 </div>
@@ -146,3 +146,26 @@
 <table style="border-collapse: collapse; width: 100%; margin-bottom: 20px;">
  <tr>
   <td width="50%" align="center" valign="top" style="padding: 10px; vertical-align: top;">
+   <b>Рисунок 9. Эксперимент 9: высокая плотность весовых зон (100 × 100)</b><br>
+   <sub>Дома: 80, пятиэтажки: 80, ТЦ: 20; зоны: жёлтые (40), красные (80), оранжевые (60)<br>
+   BFS: 198 шагов (вес 243), DFS: 3756 (вес 4773), Дейкстра: 198 (вес 199)</sub><br>
+   <img src="couriers_output/9.png" style="width: 100%; max-width: 450px; display: block; margin: 5px auto;">
+  </td>
+  <td width="50%" align="center" valign="top" style="padding: 10px; vertical-align: top;">
+   <b>Рисунок 10. Эксперимент 10: максимальное насыщение весами (100 × 100)</b><br>
+   <sub>Дома: 600, пятиэтажки: 80, ТЦ: 20; зоны: жёлтые (80), красные (160), оранжевые (120)<br>
+   BFS: 198 шагов (вес 243), DFS: 3756 (вес 4773), Дейкстра: 198 (вес 199)</sub><br>
+   <img src="couriers_output/10.png" style="width: 100%; max-width: 450px; display: block; margin: 5px auto;">
+  </td>
+ </tr>
+ <tr>
+  <td width="50%" align="center" valign="top" style="padding: 10px; vertical-align: top;">
+   <b>Рисунок 11. Эксперимент 11: плотный лабиринт с весовыми зонами (100 × 50)</b><br>
+   <sub>Дома: 750, пятиэтажки: 100, ТЦ: 25; зоны: жёлтые (160), красные (320), оранжевые (240)<br>
+   BFS: 198 шагов (вес 315), DFS: 4086 (вес 6319), Дейкстра: 198 (вес 199)</sub><br>
+   <img src="couriers_output/11.png" style="width: 100%; max-width: 450px; display: block; margin: 5px auto;">
+  </td>
+  <td width="50%" align="center" valign="top" style="padding: 10px; vertical-align: top;">
+  </td>
+ </tr>
+</table>
