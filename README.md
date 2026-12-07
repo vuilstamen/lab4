@@ -131,7 +131,7 @@
    <b>Рисунок 8. Эксперимент 8: равновесное поле 100 × 100</b><br>
    <sub>Дома: 600, пятиэтажки: 80, ТЦ: 20, равновесные ячейки (вес = 1)<br>
    BFS: 198 шагов (вес 199), DFS: 3930 (вес 4391), Дейкстра: 198 (вес 199)</sub><br>
-   <img src="couriers_output/8.png" style="width: 100%; max-width: 450px; display: block; margin: 5px auto;">
+   <img src="couriers_output/5.png" style="width: 100%; max-width: 450px; display: block; margin: 5px auto;">
   </td>
  </tr>
 </table>
